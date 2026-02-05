@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/vtibackend97_user_management
+    username: root
+    password: 123456789
+  jpa:
+    show-sql: true
+server:
+  port: 8987
+logging:
+  level:
+    root: info
